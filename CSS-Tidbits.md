@@ -1,0 +1,1 @@
+* https://meyerweb.com/eric/css/inline-format.html (inline canvas leads to strange margin)
