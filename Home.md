@@ -16,3 +16,6 @@
 
 # Optimising JS
 - http://allthingsjavascript.com/blog/index.php/2016/11/16/caching-the-length-property-in-a-for-loop/ (For loop optimization)
+
+# Type inference in TS
+- https://stackoverflow.com/questions/47817863/typescript-do-not-allow-subclasses-methods-if-variable-is-superclass-type
