@@ -12,6 +12,7 @@
 - https://www.myphysicslab.com/develop/docs/Engine2D.html
 - https://cs.gmu.edu/~eclab/projects/mason/extensions/physics2d/PhysicsEngineWriteup.pdf
 - http://www.cs.uu.nl/docs/vakken/mgp/2014-2015/Lecture%207%20-%20Collision%20Resolution.pdf
+- https://en.wikipedia.org/wiki/Elastic_collision
 
 # Optimising JS
 - http://allthingsjavascript.com/blog/index.php/2016/11/16/caching-the-length-property-in-a-for-loop/ (For loop optimization)
