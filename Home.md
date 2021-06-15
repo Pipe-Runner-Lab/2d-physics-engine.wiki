@@ -9,6 +9,8 @@
 # Physics engine fundamentals
 - https://www.codeproject.com/Articles/1029858/Making-a-D-Physics-Engine-The-Math
 - https://www.toptal.com/game/video-game-physics-part-i-an-introduction-to-rigid-body-dynamics
+- https://www.myphysicslab.com/develop/docs/Engine2D.html
+- https://cs.gmu.edu/~eclab/projects/mason/extensions/physics2d/PhysicsEngineWriteup.pdf
 
 # Optimising JS
 - http://allthingsjavascript.com/blog/index.php/2016/11/16/caching-the-length-property-in-a-for-loop/ (For loop optimization)
